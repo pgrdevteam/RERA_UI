@@ -2548,8 +2548,9 @@ font-size: 0;}
 }
 .login .modal-dialog .modal-content .modal-body .loginBox .loginRight .tab-content .loginForm .btnForgetPwd {
 	color: #4aa272;
-	text-align: right;
+	text-align: left;
 	display: block;
+	white-space: nowrap;
 }
 .login .modal-dialog .modal-content .modal-body .loginBox .loginRight .tab-content .loginForm .btnContactSubmit {
 	background: #4aa272;
