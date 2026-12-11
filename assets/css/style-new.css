@@ -5563,7 +5563,7 @@ width: 12px;}
 padding: 50px 0;
 background-size: 100% 100%; height: 540px;} 
 .productPage .prodtabContent .projectDoc .pdboxRow {margin-top: 30px;padding:0;}
-.productPage .prodtabContent .projectDoc .pdboxRow .pdBox {text-align:center; background: #fa8303; padding: 25px 0; flex-basis: 12%;}
+.productPage .prodtabContent .projectDoc .pdboxRow .pdBox {text-align:center; background: #fa8303; padding: 25px 0; flex-basis: 7%;}
 .productPage .prodtabContent .projectDoc .pdboxRow .pdBox .img a{font-size: 0;
 height: 52px;
 width: 66px;
@@ -7538,7 +7538,7 @@ max-width: 50%;}
 
 
     .productPage .prodtabContent .prodOverview .overviewBox .pBroucher .carousel .carousel-control-prev::before {content:none;}
-    .productPage .prodtabContent .projectDoc {padding:35px 0; background-size: contain;}
+    .productPage .prodtabContent .projectDoc {padding:35px 0; background-size: contain;height: auto;}
     .topLine .right .langSec ul .login {padding: 10px 24px 11px 40px;}
 
 
